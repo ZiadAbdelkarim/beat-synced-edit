@@ -86,7 +86,7 @@ pip install -r requirements.txt   # ffmpeg must be on PATH (brew install ffmpeg)
 python3 beat_map.py song.mp3
 python3 clip_tag.py footage.mp4 --thumbs
 python3 plan_edit.py song_beatmap.json footage_clips.json --html
-python3 render_edit.py footage_edl.json -a song.mp3 -v footage.mp4
+python3 render_edit.py song_edl.json -a song.mp3 -v footage.mp4
 ```
 
 ---
